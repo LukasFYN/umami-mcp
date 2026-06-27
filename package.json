@@ -39,7 +39,7 @@
     }
   ],
   "scripts": {
-    "start": "bun run index.ts",
+    "start": "bun run src/server.ts",
     "test": "bun test",
     "lint": "bunx oxlint",
     "fmt": "bunx oxfmt"
